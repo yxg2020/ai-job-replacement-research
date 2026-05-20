@@ -1,0 +1,14 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Ignore workbuddy IDE data
+.workbuddy/
+
+# Ignore publishing prep (not needed in research repo)
+github-publish/
+
+# Ignore node_modules
+node_modules/
